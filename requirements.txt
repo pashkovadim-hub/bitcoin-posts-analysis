@@ -1,0 +1,8 @@
+requests
+pandas
+kagglehub
+tqdm
+matplotlib
+seaborn
+nltk
+emoji
